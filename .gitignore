@@ -1,0 +1,25 @@
+.obsidian/workspace.json
+__pycache__/
+.pytest_cache/
+Thumbs.db
+.DS_Store
+*.pyc
+
+# Vault and ingest outputs
+raw/*
+!raw/assets/
+!raw/assets/.gitkeep
+ops/ingest/*
+!ops/ingest/.gitkeep
+
+# Domain content stays local by default
+wiki/analyses/*
+!wiki/analyses/.gitkeep
+wiki/concepts/*
+!wiki/concepts/.gitkeep
+wiki/entities/*
+!wiki/entities/.gitkeep
+wiki/sources/*
+!wiki/sources/.gitkeep
+wiki/index.md
+wiki/log.md
